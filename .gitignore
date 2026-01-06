@@ -1,0 +1,12 @@
+# Git
+.git/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Gemini/AI artifacts
+.gemini/
+task.md
+implementation_plan.md
+walkthrough.md
