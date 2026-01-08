@@ -18,6 +18,7 @@
             <nav class="nav">
                 <ul class="nav-list">
                     <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="market.html" class="nav-link">Market</a></li>
                     <li><a href="service.html" class="nav-link">Service</a></li>
                     <li><a href="collection.html" class="nav-link">Shop</a></li>
                     <li><a href="about.html" class="nav-link">About</a></li>
@@ -45,6 +46,7 @@
             </svg></button>
         <ul class="mobile-nav-list">
             <li><a href="index.html">Home</a></li>
+            <li><a href="market.html">Market</a></li>
             <li><a href="service.html">Service</a></li>
             <li><a href="collection.html">Shop</a></li>
             <li><a href="about.html">About</a></li>
@@ -151,7 +153,18 @@
             </div>
         </div>
     </footer>
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script>
+        // Initialize Firebase if config is provided
+        if (typeof firebase !== 'undefined' && firebaseConfig.apiKey !== "YOUR_API_KEY") {
+            firebase.initializeApp(firebaseConfig);
+        }
+    </script>
     <script src="script.js"></script>
+    <script src="estimate.js"></script>
 </body>
 
 </html>

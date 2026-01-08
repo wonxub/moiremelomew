@@ -5,8 +5,13 @@
 .DS_Store
 Thumbs.db
 
+# Environments & Build
+node_modules/
+.env
+.netlify/
+dist/
+
 # Gemini/AI artifacts
-.gemini/
 task.md
 implementation_plan.md
 walkthrough.md

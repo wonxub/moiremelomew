@@ -1,0 +1,21 @@
+{
+  "name": "moiremelomew",
+  "version": "1.0.0",
+  "description": "Moire Melomew Design Group Website",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test commissioned\" && exit 1",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "prisma db push"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "@prisma/client": "^5.22.0"
+  },
+  "devDependencies": {
+    "prisma": "^5.22.0"
+  }
+}
